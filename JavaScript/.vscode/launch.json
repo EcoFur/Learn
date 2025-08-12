@@ -1,0 +1,18 @@
+
+{
+    "configurations": [
+      {
+        "type": "node",
+        "request": "launch",
+        "name": "Launch Program",
+        "program": "{file}"
+      }
+    ],
+    "inputs": [
+      {
+        "type": "promptString",
+        "id": "scriptName",
+        "description": "{Enter the name of the JavaScript file to debug (e.g., 1.js)}"
+      }
+    ]
+  }

@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:I:/Learn/Manim/2025-08-07/media/videos/1/480p15/partial_movie_files/ThreeDLightSourcePosition/3139492264_907382182_531238259.mp4'
